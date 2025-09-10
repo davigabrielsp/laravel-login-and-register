@@ -2,7 +2,7 @@ version: "3.7"
 
 services:
     # image project
-    app_laravel09x:
+    app_login:
         build:
             context: .
             dockerfile: Dockerfile
